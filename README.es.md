@@ -104,6 +104,10 @@ API completa y formato de datos: [docs/RPC.md](docs/RPC.md).
 [ps2sdk](https://github.com/ps2dev/ps2sdk) y la comunidad de ps2dev. La secuencia de carga del firmware de
 Realtek sigue el driver `btrtl` del kernel de Linux.
 
+## Advertencia
+
+Este proyecto se hizo en su totalidad con el uso de IA generativa. Sientete libre de re hacer el proyecto a mano si asi lo deseas.
+
 ## Licencia
 
 _GNU General Public License v3.0_
