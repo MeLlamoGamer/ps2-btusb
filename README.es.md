@@ -96,7 +96,6 @@ API completa y formato de datos: [docs/RPC.md](docs/RPC.md).
 
 ## Hoja de ruta
 
-- Integracion con PS2Launcher para que los juegos usen los controles como si fueran pads USB.
 - Reportes de salida del DS4 (vibracion, barra de luz como indicador de jugador).
 - Soporte de mas controles y dongles.
 
@@ -107,4 +106,4 @@ Realtek sigue el driver `btrtl` del kernel de Linux.
 
 ## Licencia
 
-_Por definir — agregar un archivo `LICENSE` antes de publicar._
+_GNU General Public License v3.0_
