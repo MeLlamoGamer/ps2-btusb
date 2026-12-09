@@ -96,7 +96,6 @@ Full API and data format: [docs/RPC.md](docs/RPC.md).
 
 ## Roadmap
 
-- Integration with PS2Launcher so games can use the controllers as if they were USB pads.
 - Output reports for the DS4 (rumble, light bar as player indicator).
 - Support for more controllers / dongles.
 
