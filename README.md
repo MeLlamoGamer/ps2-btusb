@@ -107,4 +107,4 @@ sequence follows the Linux kernel `btrtl` driver.
 
 ## License
 
-_To be defined — add a `LICENSE` file before publishing._
+_GNU General Public License v3.0_
