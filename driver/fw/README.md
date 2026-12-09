@@ -1,22 +1,19 @@
-# Firmware del dongle (no incluido)
+# Dongle firmware (not included)
 
-El RTL8761B arranca sin firmware: `btusb.irx` lo carga por USB en cada arranque.
-Estos dos archivos **no estan en el repo** (son de Realtek, revisa su licencia en
-linux-firmware) y hay que ponerlos aca antes de compilar:
+The RTL8761B boots up without firmware: `btusb.irx` loads it trough USB on every boot.
+This two firmware files **aren't on this repo** and need to be put here before compiling:
 
 ```
 driver/fw/rtl8761bu_fw.bin
 driver/fw/rtl8761bu_config.bin
 ```
 
-Donde conseguirlos:
+Where to get them:
 
-- Repositorio `linux-firmware`, carpeta `rtl_bt/`:
+- `linux-firmware` Repo, `rtl_bt/` folder:
   https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git/tree/rtl_bt
-- En Linux ya estan instalados en `/lib/firmware/rtl_bt/` (si terminan en `.zst`,
-  descomprimirlos con `zstd -d`).
+- On Linux they're already installed in `/lib/firmware/rtl_bt/` (must be uncompressed with `zstd -d`).
 
-Comprobacion rapida: `xxd rtl8761bu_fw.bin | head -1` tiene que empezar con
+Fast check: `xxd rtl8761bu_fw.bin | head -1` has to start with
 `5265 616c 7465 6368` ("Realtech").
 
-Los archivos `.bin` estan en el `.gitignore` a proposito.
